@@ -1,0 +1,210 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PawPal | Your Pet's Happiness, Our Priority</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER AND NAVIGATION -->
+    <header>
+        <nav>
+            <h2 class="logo">🐾 PawPal</h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <span id="cart-count">Cart (0)</span>
+                <button id="theme-toggle">🌙 Theme</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Welcome to PawPal!</h1>
+
+                <p id="greeting"></p>
+
+                <h2>Your Pet's Happiness, Our Priority.</h2>
+
+                <p>
+                    Everything your furry friend needs,
+                    all in one place.
+                </p>
+
+                <a href="#products" class="btn">Shop Now</a>
+            </div>
+
+            <div class="hero-image">
+                <img src="images/pets.jpg"
+                     alt="Happy dog and cat together">
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about">
+            <h2>About PawPal</h2>
+
+            <p>
+                PawPal is your trusted destination for quality
+                pet care products and grooming services.
+                We believe every pet deserves love, comfort
+                and proper care.
+            </p>
+
+            <h3>Why Choose Us?</h3>
+
+            <ul>
+                <li>Quality pet care products</li>
+                <li>Affordable prices</li>
+                <li>Pet-friendly services</li>
+                <li>Customer satisfaction</li>
+            </ul>
+
+            <h3>How It Works</h3>
+
+            <ol>
+                <li>Explore our products.</li>
+                <li>Select your favourite items.</li>
+                <li>Contact us for your enquiry.</li>
+            </ol>
+        </section>
+
+        <!-- PRODUCTS SECTION -->
+        <section id="products">
+            <h2>Our Products & Services</h2>
+
+            <div id="product-container" class="product-grid">
+                <!-- JavaScript generates product cards here -->
+            </div>
+
+            <p id="cart-message"></p>
+        </section>
+
+        <!-- PRICING SECTION -->
+        <section id="pricing">
+            <h2>Our Pricing</h2>
+
+            <table>
+                <caption>PawPal Product Pricing</caption>
+
+                <thead>
+                    <tr>
+                        <th>Product</th>
+                        <th>Category</th>
+                        <th>Price</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>NutriPaws</td>
+                        <td>Pet Food</td>
+                        <td>₹499</td>
+                    </tr>
+
+                    <tr>
+                        <td>FurFresh</td>
+                        <td>Shampoo</td>
+                        <td>₹249</td>
+                    </tr>
+
+                    <tr>
+                        <td>PawToys</td>
+                        <td>Toys</td>
+                        <td>₹199</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- FIND US SECTION -->
+        <section id="find-us">
+            <h2>Find Us</h2>
+
+            <p>Visit PawPal and explore our pet care services.</p>
+
+            <iframe
+                src="https://www.google.com/maps?q=India&output=embed"
+                title="PawPal location map"
+                width="100%"
+                height="300">
+            </iframe>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact">
+            <h2>Contact PawPal</h2>
+
+            <form id="contact-form">
+
+                <label for="name">Your Name:</label>
+                <input type="text" id="name" name="name">
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email">
+
+                <label for="message">Your Message:</label>
+                <textarea id="message" name="message"></textarea>
+
+                <button type="submit">Submit Enquiry</button>
+
+                <p id="form-message"></p>
+
+            </form>
+
+            <p>Email:
+                <a href="mailto:pawpal@example.com">
+                    Contact PawPal
+                </a>
+            </p>
+
+            <p>
+                <a href="https://www.instagram.com/"
+                   target="_blank" rel="noopener noreferrer">
+                    Instagram
+                </a>
+
+                <a href="https://www.linkedin.com/"
+                   target="_blank" rel="noopener noreferrer">
+                    LinkedIn
+                </a>
+            </p>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            &copy; <span id="year"></span> PawPal.
+            All Rights Reserved.
+        </p>
+
+        <p>Your Pet's Happiness, Our Priority.</p>
+
+        <a href="#home">Back to Top</a>
+    </footer>
+
+    <button id="back-to-top">↑</button>
+
+</body>
+</html>
